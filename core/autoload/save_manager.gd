@@ -1,5 +1,4 @@
 extends Node
-# Autoload: SaveManager
 
 const PATH := "user://save.json"
 
