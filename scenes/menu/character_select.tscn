@@ -1,0 +1,201 @@
+[gd_scene format=3 uid="uid://7ssygievy386"]
+
+[ext_resource type="Texture2D" uid="uid://vu7u37or24c" path="res://assets/art/menu/uks_normal.png" id="1_0frw4"]
+[ext_resource type="Script" uid="uid://bo7enx6v7fenf" path="res://scenes/menu/character_select.gd" id="1_i4i37"]
+[ext_resource type="Texture2D" uid="uid://d2h57885wb33v" path="res://assets/art/shared/ui/panel.png" id="2_nbeft"]
+[ext_resource type="Texture2D" uid="uid://df3gd87ybjowr" path="res://assets/art/shared/ui/input_normal.png" id="3_i4i37"]
+[ext_resource type="Texture2D" uid="uid://dksky35xuufi0" path="res://assets/art/menu/portrait_perempuan.png" id="4_m7y3p"]
+[ext_resource type="Texture2D" uid="uid://brywk5u6psopb" path="res://assets/art/menu/portrait_laki_laki.png" id="5_2mxrx"]
+[ext_resource type="Texture2D" uid="uid://b633g26igno6k" path="res://assets/art/shared/ui/button_normal.png" id="6_nbeft"]
+[ext_resource type="Script" uid="uid://c34tt6jw7uf73" path="res://assets/art/shared/ui/pixel_button.gd" id="7_aofas"]
+[ext_resource type="Texture2D" uid="uid://dygqselt3rv7d" path="res://assets/art/shared/ui/button_hover1.png" id="9_8f1j4"]
+[ext_resource type="Texture2D" uid="uid://c7ls234p2qqw2" path="res://assets/art/shared/ui/button_ditekan.png" id="10_edg0r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v4ygp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7fucv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i4i37"]
+
+[node name="CharacterSelect" type="Control" unique_id=3755041]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i4i37")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1653307846]
+scale = Vector2(1.4968749, 1.4916664)
+texture = ExtResource("1_0frw4")
+centered = false
+
+[node name="Popup" type="Control" parent="." unique_id=1361745227]
+anchors_preset = 0
+offset_left = 144.0
+offset_top = 28.0
+offset_right = 816.0
+offset_bottom = 512.0
+
+[node name="Panel" type="NinePatchRect" parent="Popup" unique_id=2122619790]
+layout_mode = 0
+offset_left = -35.0
+offset_top = -4.0
+offset_right = 352.0
+offset_bottom = 245.0
+scale = Vector2(2, 2)
+texture = ExtResource("2_nbeft")
+patch_margin_left = 34
+patch_margin_top = 34
+patch_margin_right = 34
+patch_margin_bottom = 34
+
+[node name="Title" type="Label" parent="Popup" unique_id=641969165]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 43.0
+offset_right = 671.0
+offset_bottom = 99.0
+theme_override_font_sizes/font_size = 24
+text = "Pilih Relawan PMR"
+horizontal_alignment = 1
+
+[node name="BtnFemale" type="Button" parent="Popup" unique_id=2140096368]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 88.0
+offset_right = 312.0
+offset_bottom = 280.0
+flat = true
+
+[node name="Frame" type="NinePatchRect" parent="Popup/BtnFemale" unique_id=385398515]
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 96.0
+scale = Vector2(2, 2)
+texture = ExtResource("3_i4i37")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Potrait" type="TextureRect" parent="Popup/BtnFemale" unique_id=1852794491]
+layout_mode = 0
+offset_right = 192.0
+offset_bottom = 178.0
+mouse_filter = 2
+texture = ExtResource("4_m7y3p")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Mark" type="Label" parent="Popup/BtnFemale" unique_id=188248956]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 146.0
+offset_right = 190.0
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 24
+text = "Dipilih"
+horizontal_alignment = 1
+
+[node name="BtnMale" type="Button" parent="Popup" unique_id=1571061868]
+layout_mode = 0
+offset_left = 369.0
+offset_top = 88.0
+offset_right = 561.0
+offset_bottom = 280.0
+flat = true
+
+[node name="Frame" type="NinePatchRect" parent="Popup/BtnMale" unique_id=1703155791]
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 96.0
+scale = Vector2(2, 2)
+texture = ExtResource("3_i4i37")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Potrait" type="TextureRect" parent="Popup/BtnMale" unique_id=425208311]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 10.0
+offset_right = 191.0
+offset_bottom = 178.0
+mouse_filter = 2
+texture = ExtResource("5_2mxrx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Mark" type="Label" parent="Popup/BtnMale" unique_id=1628869874]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 150.0
+offset_right = 194.0
+offset_bottom = 184.0
+theme_override_font_sizes/font_size = 24
+text = "Dipilih"
+horizontal_alignment = 1
+
+[node name="NameInput" type="LineEdit" parent="Popup" unique_id=1442278931]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 290.0
+offset_right = 492.0
+offset_bottom = 362.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_v4ygp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7fucv")
+placeholder_text = "Masukkan Nama"
+alignment = 1
+max_length = 12
+
+[node name="Panel" type="NinePatchRect" parent="Popup/NameInput" unique_id=1428204891]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.07
+anchor_top = 0.083000004
+anchor_right = -0.07
+anchor_bottom = 0.083000004
+offset_left = -14.6
+offset_top = -1.9760003
+offset_right = 178.4
+offset_bottom = 31.024
+scale = Vector2(2, 2)
+texture = ExtResource("3_i4i37")
+patch_margin_left = 34
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="BtnEnter" type="Button" parent="Popup" unique_id=2029281777]
+layout_mode = 0
+offset_left = 235.0
+offset_top = 375.0
+offset_right = 429.0
+offset_bottom = 417.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4i37")
+text = "Masuk Ke Game"
+flat = true
+script = ExtResource("7_aofas")
+tex_normal = ExtResource("6_nbeft")
+tex_hover = ExtResource("9_8f1j4")
+tex_pressed = ExtResource("10_edg0r")
+
+[node name="Panel" type="NinePatchRect" parent="Popup/BtnEnter" unique_id=1367001159]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -47.0
+offset_top = -6.0
+offset_right = 91.0
+offset_bottom = 24.5
+scale = Vector2(2, 2)
+texture = ExtResource("6_nbeft")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
